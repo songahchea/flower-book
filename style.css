@@ -1,0 +1,43 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f6f6f6;
+}
+
+header{
+    background:white;
+    padding:20px;
+    position:sticky;
+    top:0;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+}
+
+h1{
+    text-align:center;
+    color:#ff4d8d;
+    margin-bottom:15px;
+}
+
+#search{
+    width:100%;
+    padding:12px;
+    border-radius:12px;
+    border:1px solid #ddd;
+    font-size:16px;
+}
+
+#count{
+    text-align:center;
+    margin-top:10px;
+    color:#666;
+    font-weight:bold;
+}
+
+#flower-list{
+    padding:20px;
+}
